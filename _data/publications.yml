@@ -16,16 +16,15 @@
   - name: Eddy Chen
   - name: Lvmin Zhang
   - name: Anyi Rao
-  venue: arXiv
+  venue: Technical Report
   year: 2026
-  paper_url: https://arxiv.org/abs/2611.35062
+  paper_url: https://arxiv.org/pdf/2611.35062
   image: images/publications/zoooo-wm.jpg
   image_alt: Zoooo-WM teaser illustrating emergent storytelling and playable cinematic worlds.
   image_width: 1501
   image_height: 687
 - id: koine
   title: 'Koine: A Real-Time Multiplayer World Model on Common Ground'
-  authors_label: Co-first authors
   authors:
   - name: Ruicheng Zhang
     equal: true
@@ -37,6 +36,7 @@
     world modelling.
   image_width: 1501
   image_height: 542
+  authors_suffix: et al.
 - id: radc
   title: 'RADC: Risk-Aware Dual Caching for Vision-Language Test-Time Adaptation'
   authors:
@@ -46,9 +46,9 @@
     equal: true
   - name: Xuejiao Li
   - name: Jun Zhou
-  venue: arXiv
+  venue: Under Review
   year: 2026
-  paper_url: https://arxiv.org/abs/2610.06932
+  paper_url: https://arxiv.org/pdf/2610.06932
   image: images/publications/radc.png
   image_alt: RADC method overview showing risk-aware dual caching for test-time adaptation.
   image_width: 1501
@@ -65,9 +65,9 @@
   - name: Mengtang Li
   - name: Deyu Meng
   - name: Chenqiang Gao
-  venue: arXiv
+  venue: Under Review
   year: 2026
-  paper_url: https://arxiv.org/abs/2608.14207
+  paper_url: https://arxiv.org/pdf/2608.14207
   image: images/publications/mmusv-sim.jpg
   image_alt: MMUSV-Sim overview of a maritime cooperative perception scenario.
   image_width: 1501
@@ -82,9 +82,9 @@
   - name: Ruicheng Zhang
   - name: Deyu Meng
   - name: Chenqiang Gao
-  venue: arXiv
+  venue: Under Review
   year: 2026
-  paper_url: https://arxiv.org/abs/2608.08555
+  paper_url: https://arxiv.org/pdf/2608.08555
   image: images/publications/sc-diff.png
   image_alt: SC-Diff overview of semantically calibrated visible-to-infrared image translation.
   image_width: 1501

@@ -3,13 +3,13 @@
   <article class="paper-box publication-card" id="paper-{{ paper.id }}" aria-labelledby="publication-title-{{ paper.id }}">
     <div class="paper-box-image">
       <div class="publication-image-wrap">
-        <div class="badge">{{ paper.venue | escape }}{% if paper.year %} {{ paper.year }}{% endif %}</div>
+        <div class="badge">{{ paper.venue | escape }}</div>
         <img src="{{ paper.image | relative_url }}" alt="{{ paper.image_alt | escape }}" loading="lazy"{% if paper.image_width and paper.image_height %} width="{{ paper.image_width }}" height="{{ paper.image_height }}"{% endif %}>
       </div>
     </div>
     <div class="paper-box-text">
       <p class="publication-title" id="publication-title-{{ paper.id }}"><strong>{{ paper.title | escape }}</strong></p>
-      <p class="publication-authors">{% if paper.authors_label %}{{ paper.authors_label | escape }}: {% endif %}{% for author in paper.authors %}{% if author.name == site.author.name %}<strong>{% endif %}{{ author.name | escape }}{% if author.equal %}<sup>*</sup>{% endif %}{% if author.name == site.author.name %}</strong>{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+      <p class="publication-authors">{% if paper.authors_label %}{{ paper.authors_label | escape }}: {% endif %}{% for author in paper.authors %}{% if author.name == site.author.name %}<strong>{% endif %}{{ author.name | escape }}{% if author.equal %}<sup>*</sup>{% endif %}{% if author.name == site.author.name %}</strong>{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}{% if paper.authors_suffix %}, {{ paper.authors_suffix | escape }}{% endif %}</p>
       {% if paper.paper_url %}
       <p class="publication-links"><a href="{{ paper.paper_url | escape }}" target="_blank" rel="noopener noreferrer">Paper</a></p>
       {% endif %}
