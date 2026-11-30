@@ -3,7 +3,7 @@
   <article class="paper-box publication-card" id="paper-{{ paper.id }}" aria-labelledby="publication-title-{{ paper.id }}">
     <div class="paper-box-image">
       <div class="publication-image-wrap">
-        <div class="badge">{{ paper.venue | escape }} {{ paper.year }}</div>
+        <div class="badge">{{ paper.venue | escape }}{% if paper.year %} {{ paper.year }}{% endif %}</div>
         <img src="{{ paper.image | relative_url }}" alt="{{ paper.image_alt | escape }}" loading="lazy"{% if paper.image_width and paper.image_height %} width="{{ paper.image_width }}" height="{{ paper.image_height }}"{% endif %}>
       </div>
     </div>
