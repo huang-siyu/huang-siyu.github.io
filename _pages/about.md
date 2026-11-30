@@ -20,6 +20,14 @@ My research has progressed from robust vision-language representations and image
 
 - *Nov. 2026*: My personal homepage is online.
 
+<span class="anchor" id="section-publications"></span>
+
+# 📝 Publications
+
+<p class="publication-note"><sup>*</sup> Equal contribution.</p>
+
+{% include publications.html %}
+
 <span class="anchor" id="section-education"></span>
 
 # 🎓 Education

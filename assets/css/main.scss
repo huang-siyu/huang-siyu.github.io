@@ -88,6 +88,69 @@
 }
 
 $scroll_offset : 2em;
+.publication-note {
+    color: $dark-gray;
+    font-size: 0.875rem;
+}
+
+.publication-card {
+    .paper-box-image {
+        display: block;
+        order: 1;
+
+        img {
+            display: block;
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            object-fit: contain;
+            border: 1px solid $border-color;
+            border-radius: 4px;
+            box-shadow: none;
+        }
+    }
+
+    .publication-image-wrap {
+        width: 100%;
+    }
+
+    .badge {
+        position: static;
+        display: inline-block;
+        margin: 0 0 0.6rem;
+        padding: 0.2rem 0.6rem;
+        border-radius: 3px;
+        font-size: 0.875rem;
+        line-height: 1.4;
+    }
+
+    .paper-box-text {
+        order: 2;
+        padding-top: 1rem;
+
+        @include breakpoint($medium) {
+            padding-top: 0;
+        }
+    }
+
+    .publication-title {
+        margin: 0 0 0.6rem;
+    }
+
+    .publication-authors {
+        line-height: 1.6;
+        margin-bottom: 0.75rem;
+
+        sup {
+            font-size: 0.75em;
+        }
+    }
+
+    .publication-links {
+        margin-bottom: 0;
+    }
+}
+
 h1:before, .anchor:before { 
     content: ''; 
     display: block; 

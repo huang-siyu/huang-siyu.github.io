@@ -1,0 +1,92 @@
+- id: zoooo-wm
+  title: 'Toward Social World Models: Emergent Stories and Playable Cinematic Worlds'
+  authors:
+  - name: Zoooo Team
+  - name: Zeyu Zhang
+  - name: Xianghao Kong
+  - name: Songlin Yang
+  - name: Longji Huang
+  - name: Mingchen Li
+  - name: Xuyi Yang
+  - name: Hohin Kwan
+  - name: Shiqin Hou
+  - name: Yudi Xie
+  - name: Siyu Huang
+  - name: Xuhuan Shen
+  - name: Eddy Chen
+  - name: Lvmin Zhang
+  - name: Anyi Rao
+  venue: arXiv
+  year: 2026
+  paper_url: https://arxiv.org/abs/2611.35062
+  image: images/publications/zoooo-wm.jpg
+  image_alt: Zoooo-WM teaser illustrating emergent storytelling and playable cinematic worlds.
+  image_width: 1501
+  image_height: 687
+- id: koine
+  title: 'Koine: A Real-Time Multiplayer World Model on Common Ground'
+  authors_label: Co-first authors
+  authors:
+  - name: Ruicheng Zhang
+    equal: true
+  - name: Siyu Huang
+    equal: true
+  venue: Manuscript
+  year: 2026
+  image: images/publications/koine.jpg
+  image_alt: Koine teaser showing multiplayer view consistency, parallel visual worlds, and ten-player
+    world modelling.
+  image_width: 1501
+  image_height: 542
+- id: radc
+  title: 'RADC: Risk-Aware Dual Caching for Vision-Language Test-Time Adaptation'
+  authors:
+  - name: Siyu Huang
+    equal: true
+  - name: Yueyong Chen
+    equal: true
+  - name: Xuejiao Li
+  - name: Jun Zhou
+  venue: arXiv
+  year: 2026
+  paper_url: https://arxiv.org/abs/2610.06932
+  image: images/publications/radc.png
+  image_alt: RADC method overview showing risk-aware dual caching for test-time adaptation.
+  image_width: 1501
+  image_height: 836
+- id: mmusv-sim
+  title: 'MMUSV-Sim: A Maritime Simulation Platform for Multi-USV Cooperative Perception'
+  authors:
+  - name: Ziao Li
+  - name: Jianxiong Ye
+  - name: Biao Tang
+  - name: Leping Zhang
+  - name: Kun Zuo
+  - name: Siyu Huang
+  - name: Mengtang Li
+  - name: Deyu Meng
+  - name: Chenqiang Gao
+  venue: arXiv
+  year: 2026
+  paper_url: https://arxiv.org/abs/2608.14207
+  image: images/publications/mmusv-sim.jpg
+  image_alt: MMUSV-Sim overview of a maritime cooperative perception scenario.
+  image_width: 1501
+  image_height: 787
+- id: sc-diff
+  title: 'SC-Diff: Semantically Calibrated Diffusion for Visible-to-Infrared Image Translation'
+  authors:
+  - name: Junyin Zhang
+  - name: Siyu Huang
+  - name: Jianxiong Ye
+  - name: Haowei Gong
+  - name: Ruicheng Zhang
+  - name: Deyu Meng
+  - name: Chenqiang Gao
+  venue: arXiv
+  year: 2026
+  paper_url: https://arxiv.org/abs/2608.08555
+  image: images/publications/sc-diff.png
+  image_alt: SC-Diff overview of semantically calibrated visible-to-infrared image translation.
+  image_width: 1501
+  image_height: 612
