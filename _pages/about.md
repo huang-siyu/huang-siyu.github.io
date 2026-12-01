@@ -43,7 +43,7 @@ My research has progressed from robust vision-language representations and image
 
 - *Aug. 2026 - Present*, Banana Lab, Zoooo.
 - *Jan. 2026 - July 2026*, Tsinghua Shenzhen International Graduate School.
-- *July 2025 - Sept. 2026*, Human Cyber Physical Intelligence Integration Lab (HCP Lab).
+- *July 2025 - Sept. 2026*, Human Cyber Physical Intelligence Integration Lab (HCP Lab, SYSU).
 
 <span class="anchor" id="section-awards"></span>
 
