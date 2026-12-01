@@ -18,8 +18,10 @@ My research has progressed from robust vision-language representations and image
 
 # 🔥 News
 
-- *Dec. 2026*: 🎆🎆 SC-Diff is accepted by TCSVT！！
-- *Nov. 2026*: My personal homepage is online.
+<div class="news-scroll" role="list">
+  <div role="listitem">∙ 2026/12: SC-Diff is accepted by TCSVT！！</div>
+  <div role="listitem">∙ 2026/11: My personal homepage is online.</div>
+</div>
 
 <span class="anchor" id="section-publications"></span>
 

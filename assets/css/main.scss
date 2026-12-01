@@ -88,6 +88,16 @@
 }
 
 $scroll_offset : 2em;
+.news-scroll {
+    max-height: 14.4em;
+    line-height: 1.6;
+    overflow-y: auto;
+    padding-right: 10px;
+    padding-left: 10px;
+    margin-bottom: 1em;
+    border-left: 4px solid #eee;
+}
+
 .publication-note {
     color: $dark-gray;
     font-size: 0.875rem;
