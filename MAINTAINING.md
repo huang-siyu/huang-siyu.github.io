@@ -28,4 +28,4 @@ Google Scholar 个人主页链接已配置。引用统计由 `_config.yml` 的 `
 
 后续可在 `_pages/about.md` 按实际进展更新个人信息和实习经历。各节使用图标标题，导航使用独立锚点。
 
-论文的作者顺序与题名以当前 arXiv 版本为准。Zoooo-WM 标为 Technical Report，SC-Diff 标为 TCSVT，其余论文标为 Under Review。Paper 使用 arXiv 的 `/pdf/` 直链。Koine 列明两位共同一作后追加 `et al.`，条目下方不放 Paper 链接；公开链接可在发布后填入 `paper_url`。`equal: true` 表示等贡献，站点作者的姓名自动加粗。
+论文的作者顺序与题名以当前 arXiv 版本为准。Zoooo-WM 标为 Technical Report，SC-Diff 标为 IEEE TCSVT 2026，其余论文标为 Under Review。Paper 使用 arXiv 的 `/pdf/` 直链，`webpage_url` 用于添加项目主页链接。Koine 列明两位共同一作后追加 `et al.`，条目下方不放 Paper 链接；公开链接可在发布后填入 `paper_url`。`equal: true` 表示等贡献，站点作者的姓名自动加粗。

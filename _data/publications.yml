@@ -23,6 +23,7 @@
   image_alt: Zoooo-WM teaser illustrating emergent storytelling and playable cinematic worlds.
   image_width: 1501
   image_height: 687
+  webpage_url: https://zoooo.ai/research/zoooo-wm
 - id: koine
   title: 'Koine: A Real-Time Multiplayer World Model on Common Ground'
   authors:
@@ -82,7 +83,7 @@
   - name: Ruicheng Zhang
   - name: Deyu Meng
   - name: Chenqiang Gao
-  venue: TCSVT
+  venue: IEEE TCSVT 2026
   year: 2026
   paper_url: https://arxiv.org/pdf/2608.08555
   image: images/publications/sc-diff.png

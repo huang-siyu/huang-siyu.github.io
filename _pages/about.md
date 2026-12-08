@@ -18,7 +18,7 @@ My research has progressed from robust vision-language representations and image
 
 # 🔥 News
 
-- *Dec. 2026*: &nbsp;🎉🎉 SC-Diff is accepted by TCSVT！！
+- *Dec. 2026*: &nbsp;🎉🎉 SC-Diff is accepted by IEEE TCSVT 2026！！
 - *Nov. 2026*: My personal homepage is online.
 
 <span class="anchor" id="section-publications"></span>
